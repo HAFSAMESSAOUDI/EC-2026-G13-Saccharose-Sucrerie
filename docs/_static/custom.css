@@ -1,0 +1,7 @@
+body { color: #18314a; font-family: system-ui, sans-serif; }
+div.body h1, div.body h2, div.body h3 { color: #075985; font-family: system-ui, sans-serif; }
+div.body h1 { border-bottom: 3px solid #0e7490; padding-bottom: .6em; }
+a { color: #0369a1; }
+div.body { max-width: 920px; }
+table.docutils { display: block; overflow-x: auto; font-size: .9rem; }
+div.admonition { border-left: 4px solid #0e7490; background: #f0f9ff; }
