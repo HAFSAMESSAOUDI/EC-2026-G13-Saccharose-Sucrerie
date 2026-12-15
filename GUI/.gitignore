@@ -1,0 +1,28 @@
+<<<<<<< HEAD
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+docs/_build/
+.DS_Store
+Thumbs.db
+=======
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.env.*
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.DS_Store
+Thumbs.db
+>>>>>>> 94a5588 (Initial commit - SUGAR PROCESS GUI)
