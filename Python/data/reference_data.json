@@ -1,0 +1,58 @@
+
+{
+  "metadata": {
+    "description": "Données de référence pour la validation du simulateur",
+    "version": "1.0.0",
+    "status": "provisional",
+    "note": "Les données doivent être accompagnées de leurs sources bibliographiques avant toute validation industrielle."
+  },
+  "thermodynamics": {
+    "model": "IAPWS-IF97",
+    "fluid": "Water",
+    "pressure_unit": "MPa absolute",
+    "temperature_unit": "degC",
+    "enthalpy_unit": "kJ/kg",
+    "saturation_temperature": [
+      {
+        "pressure_MPa_abs": 0.020,
+        "temperature_C": 60.06
+      },
+      {
+        "pressure_MPa_abs": 0.050,
+        "temperature_C": 81.32
+      },
+      {
+        "pressure_MPa_abs": 0.100,
+        "temperature_C": 99.61
+      },
+      {
+        "pressure_MPa_abs": 0.200,
+        "temperature_C": 120.21
+      },
+      {
+        "pressure_MPa_abs": 0.500,
+        "temperature_C": 151.84
+      }
+    ],
+    "source": "IAPWS Industrial Formulation 1997"
+  },
+  "sucrose_solubility": {
+    "property": "kg sucrose per kg water",
+    "status": "illustrative_provisional",
+    "data": [
+      {"temperature_C": 20.0, "solubility_kg_kg_water": 2.04},
+      {"temperature_C": 30.0, "solubility_kg_kg_water": 2.17},
+      {"temperature_C": 40.0, "solubility_kg_kg_water": 2.38},
+      {"temperature_C": 50.0, "solubility_kg_kg_water": 2.60},
+      {"temperature_C": 60.0, "solubility_kg_kg_water": 2.87},
+      {"temperature_C": 70.0, "solubility_kg_kg_water": 3.20},
+      {"temperature_C": 80.0, "solubility_kg_kg_water": 3.62}
+    ],
+    "source": "Valeurs indicatives à remplacer ou confirmer par une référence expérimentale documentée"
+  },
+  "validation_tolerances": {
+    "mass_balance_relative": 1e-6,
+    "energy_balance_relative": 1e-4,
+    "unit_conversion_relative": 1e-9
+  }
+}

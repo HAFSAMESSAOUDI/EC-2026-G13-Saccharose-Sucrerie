@@ -1,0 +1,12 @@
+{
+    "project": "SUGAR PROCESS SIMULATOR",
+    "test": "Générateur de rapports opérationnel",
+    "mass_balance": {
+        "feed_kg_h": 10000.0,
+        "product_kg_h": 8750.0,
+        "evaporated_water_kg_h": 1250.0
+    },
+    "validation": {
+        "status": "TEST"
+    }
+}

@@ -1,0 +1,23 @@
+========================================================================================
+                                SUGAR PROCESS SIMULATOR                                 
+                           RAPPORT SCIENTIFIQUE DE SIMULATION                           
+========================================================================================
+
+Titre       : Test du générateur de rapports
+Version     : 1.3.0
+Date        : 07/12/2026 21:15:27 Maroc
+
+----------------------------------------------------------------------------------------
+
+Project : SUGAR PROCESS SIMULATOR
+Test : Générateur de rapports opérationnel
+Mass balance :
+    Feed kg h : 10000.0
+    Product kg h : 8750.0
+    Evaporated water kg h : 1250.0
+Validation :
+    Status : TEST
+
+----------------------------------------------------------------------------------------
+                                     FIN DU RAPPORT                                     
+========================================================================================

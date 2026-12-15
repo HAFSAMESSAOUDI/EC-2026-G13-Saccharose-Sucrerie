@@ -1,0 +1,438 @@
+========================================================================================
+                                SUGAR PROCESS SIMULATOR                                 
+                           RAPPORT SCIENTIFIQUE DE SIMULATION                           
+========================================================================================
+
+Titre       : Scénario de référence
+Version     : 1.3.0
+Date        : 11/12/2026 10:50:57 Maroc
+
+----------------------------------------------------------------------------------------
+
+Inputs :
+    Feed flow kg h : 10000.0
+    Feed temperature c : 95.0
+    Water fraction : 0.84
+    Sucrose fraction : 0.14
+    Reducing sugars fraction : 0.008
+    Soluble non sugars fraction : 0.006999999999999999
+    Insoluble solids fraction : 0.005
+    Number of effects : 3
+    Target soluble solids fraction : 0.8
+    Steam pressure mpa abs : 10.0
+    Last effect pressure mpa abs : 5.0
+    Crystallization temperature c : 60.0
+    Crystallization pressure mpa abs : 1.5
+    Seed crystals kg h : 8082.35
+    Crystallizer evaporated water kg h : 0.0
+Feed stream :
+    Water : 8400.0
+    Sucrose : 1400.0000000000002
+    Reducing sugars : 80.0
+    Soluble non sugars : 69.99999999999999
+    Insoluble solids : 50.0
+Evaporator result :
+    Inlet :
+        Water : 8400.0
+        Sucrose : 1400.0000000000002
+        Reducing sugars : 80.0
+        Soluble non sugars : 69.99999999999999
+        Insoluble solids : 50.0
+    Outlet :
+        Water : 387.4999999999991
+        Sucrose : 1400.0000000000002
+        Reducing sugars : 80.0
+        Soluble non sugars : 69.99999999999999
+        Insoluble solids : 50.0
+    Effects :
+        Élément 1 :
+            Effect number : 1
+            Pressure mpa abs : 8.333333333333334
+            Saturation temperature c : 297.8730380456009
+            Boiling temperature c : 297.8730380456009
+            Bpe c : 0.0
+            Inlet :
+                Water : 8400.0
+                Sucrose : 1400.0000000000002
+                Reducing sugars : 80.0
+                Soluble non sugars : 69.99999999999999
+                Insoluble solids : 50.0
+            Outlet :
+                Water : 5729.166666666666
+                Sucrose : 1400.0000000000002
+                Reducing sugars : 80.0
+                Soluble non sugars : 69.99999999999999
+                Insoluble solids : 50.0
+            Evaporated water : 2670.8333333333335
+            Evaporation fraction : 0.31795634920634924
+            Latent heat kj kg : 1420.6536407892827
+            Thermal duty kw : 1053.9803052614934
+            Heat transfer area m2 : None
+            Mass balance residual : 4.547473508864641e-13
+        Élément 2 :
+            Effect number : 2
+            Pressure mpa abs : 6.454972243679029
+            Saturation temperature c : 280.39699206196815
+            Boiling temperature c : 280.39699206196815
+            Bpe c : 0.0
+            Inlet :
+                Water : 5729.166666666666
+                Sucrose : 1400.0000000000002
+                Reducing sugars : 80.0
+                Soluble non sugars : 69.99999999999999
+                Insoluble solids : 50.0
+            Outlet :
+                Water : 3058.3333333333326
+                Sucrose : 1400.0000000000002
+                Reducing sugars : 80.0
+                Soluble non sugars : 69.99999999999999
+                Insoluble solids : 50.0
+            Evaporated water : 2670.8333333333335
+            Evaporation fraction : 0.46618181818181825
+            Latent heat kj kg : 1540.618492054172
+            Thermal duty kw : 1142.9820062577828
+            Heat transfer area m2 : None
+            Mass balance residual : -4.547473508864641e-13
+        Élément 3 :
+            Effect number : 3
+            Pressure mpa abs : 5.0
+            Saturation temperature c : 263.9428711863302
+            Boiling temperature c : 263.9428711863302
+            Bpe c : 0.0
+            Inlet :
+                Water : 3058.3333333333326
+                Sucrose : 1400.0000000000002
+                Reducing sugars : 80.0
+                Soluble non sugars : 69.99999999999999
+                Insoluble solids : 50.0
+            Outlet :
+                Water : 387.4999999999991
+                Sucrose : 1400.0000000000002
+                Reducing sugars : 80.0
+                Soluble non sugars : 69.99999999999999
+                Insoluble solids : 50.0
+            Evaporated water : 2670.8333333333335
+            Evaporation fraction : 0.8732970027247959
+            Latent heat kj kg : 1639.7250237112378
+            Thermal duty kw : 1216.5089585635458
+            Heat transfer area m2 : None
+            Mass balance residual : 4.547473508864641e-13
+    Total evaporated water : 8012.5
+    Total thermal duty kw : 3413.4712700828222
+    Equivalent single effect steam kg h : 9326.388377369783
+    Overall mass balance residual : 9.094947017729282e-13
+    Mass balance closed : True
+    Target concentration : 0.8
+    Achieved concentration : 0.8000000000000004
+    Concentration reached : True
+    Warnings :
+        Élément 1 :
+            La repartition de l'evaporation est imposee par des poids et non determinee par un solveur thermique.
+        Élément 2 :
+            La BPE est une donnee d'entree facultative. Elle n'est pas calculee a partir de la composition.
+        Élément 3 :
+            Les pertes thermiques et les pertes de produit ne sont pas modelisees.
+        Élément 4 :
+            La consommation reelle de vapeur ne peut pas etre deduite de la seule somme des charges thermiques.
+        Élément 5 :
+            La vapeur equivalente est une estimation a simple effet. Elle ne represente pas la consommation reelle d'une batterie multi-effets.
+Crystallizer result :
+    Temperature c : 60.0
+    Pressure mpa abs : 1.5
+    Evaporated water : 0.0
+    Feed water : 387.4999999999991
+    Feed sucrose : 1400.0000000000002
+    Feed reducing sugars : 80.0
+    Feed soluble non sugars : 69.99999999999999
+    Feed insoluble solids : 50.0
+    Seed crystals : 8082.35
+    Solubility kg per kg water : 2.87
+    Saturation capacity : 1112.1249999999975
+    Sucrose concentration before crystallization : 3.612903225806461
+    Supersaturation ratio before crystallization : 1.2588512981904045
+    Mother liquor water : 387.4999999999991
+    Mother liquor sucrose : 1112.1249999999975
+    Mother liquor reducing sugars : 80.0
+    Mother liquor soluble non sugars : 69.99999999999999
+    Mother liquor insoluble solids : 50.0
+    Crystal mass out : 8370.225000000002
+    Net crystal growth : 287.8750000000018
+    Vapor mass : 0.0
+    Mother liquor mass : 1699.6249999999966
+    Total output mass : 10069.849999999999
+    Sucrose recovery : 0.20562500000000128
+    Crystal mass fraction in mother and crystals : 0.8312164530752696
+    Saturation state : crystallization
+    Total input mass : 10069.85
+    Overall mass residual : 1.8189894035458565e-12
+    Water balance residual : 0.0
+    Sucrose balance residual : 0.0
+    Reducing sugars balance residual : 0.0
+    Soluble non sugars balance residual : 0.0
+    Insoluble solids balance residual : 0.0
+    Mass balance closed : True
+Validation report :
+    Checks :
+        Élément 1 :
+            Name : Alimentation generale - Debit total positif
+            Passed : True
+            Message : Debit total = 10000.000000 kg/h
+            Value : 10000.0
+            Expected : 0.0
+            Unit : kg/h
+        Élément 2 :
+            Name : Alimentation generale - Concentration physique
+            Passed : True
+            Message : Fraction de solides solubles : 0.15577889
+            Value : 0.15577889447236185
+            Expected : 1.0
+            Unit : fraction
+        Élément 3 :
+            Name : Entree evaporateur - Debit total positif
+            Passed : True
+            Message : Debit total = 10000.000000 kg/h
+            Value : 10000.0
+            Expected : 0.0
+            Unit : kg/h
+        Élément 4 :
+            Name : Entree evaporateur - Concentration physique
+            Passed : True
+            Message : Fraction de solides solubles : 0.15577889
+            Value : 0.15577889447236185
+            Expected : 1.0
+            Unit : fraction
+        Élément 5 :
+            Name : Sortie evaporateur - Debit total positif
+            Passed : True
+            Message : Debit total = 1987.500000 kg/h
+            Value : 1987.4999999999993
+            Expected : 0.0
+            Unit : kg/h
+        Élément 6 :
+            Name : Sortie evaporateur - Concentration physique
+            Passed : True
+            Message : Fraction de solides solubles : 0.80000000
+            Value : 0.8000000000000004
+            Expected : 1.0
+            Unit : fraction
+        Élément 7 :
+            Name : Evaporateur - Bilan d'eau
+            Passed : True
+            Message : Residuel = 9.094947018e-13 kg/h
+            Value : 8012.500000000001
+            Expected : 8012.5
+            Unit : kg/h
+        Élément 8 :
+            Name : Evaporateur - Bilan massique global
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 10000.0
+            Expected : 10000.0
+            Unit : kg/h
+        Élément 9 :
+            Name : Evaporateur - Conservation sucrose
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 1400.0000000000002
+            Expected : 1400.0000000000002
+            Unit : kg/h
+        Élément 10 :
+            Name : Evaporateur - Conservation reducing_sugars
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 80.0
+            Expected : 80.0
+            Unit : kg/h
+        Élément 11 :
+            Name : Evaporateur - Conservation soluble_non_sugars
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 69.99999999999999
+            Expected : 69.99999999999999
+            Unit : kg/h
+        Élément 12 :
+            Name : Evaporateur - Conservation insoluble_solids
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 50.0
+            Expected : 50.0
+            Unit : kg/h
+        Élément 13 :
+            Name : Evaporateur - Nombre d'effets
+            Passed : True
+            Message : Nombre d'effets calcules : 3
+            Value : 3.0
+            Expected : None
+            Unit : effets
+        Élément 14 :
+            Name : Effet 1 - Fermeture massique
+            Passed : True
+            Message : Residuel = 4.547473509e-13 kg/h
+            Value : 4.547473508864641e-13
+            Expected : 0.0
+            Unit : kg/h
+        Élément 15 :
+            Name : Effet 2 - Fermeture massique
+            Passed : True
+            Message : Residuel = -4.547473509e-13 kg/h
+            Value : -4.547473508864641e-13
+            Expected : 0.0
+            Unit : kg/h
+        Élément 16 :
+            Name : Effet 3 - Fermeture massique
+            Passed : True
+            Message : Residuel = 4.547473509e-13 kg/h
+            Value : 4.547473508864641e-13
+            Expected : 0.0
+            Unit : kg/h
+        Élément 17 :
+            Name : Evaporateur - Residuel global declare
+            Passed : True
+            Message : Residuel = 9.094947018e-13 kg/h
+            Value : 9.094947017729282e-13
+            Expected : 0.0
+            Unit : kg/h
+        Élément 18 :
+            Name : Evaporateur - Indicateur de fermeture
+            Passed : True
+            Message : mass_balance_closed = True
+            Value : None
+            Expected : None
+            Unit : 
+        Élément 19 :
+            Name : Evaporateur - Concentration cible
+            Passed : True
+            Message : Concentration obtenue = 0.80000000 ; cible = 0.80000000
+            Value : 0.8000000000000004
+            Expected : 0.8
+            Unit : fraction
+        Élément 20 :
+            Name : Connexion - water
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 387.4999999999991
+            Expected : 387.4999999999991
+            Unit : kg/h
+        Élément 21 :
+            Name : Connexion - sucrose
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 1400.0000000000002
+            Expected : 1400.0000000000002
+            Unit : kg/h
+        Élément 22 :
+            Name : Connexion - reducing_sugars
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 80.0
+            Expected : 80.0
+            Unit : kg/h
+        Élément 23 :
+            Name : Connexion - soluble_non_sugars
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 69.99999999999999
+            Expected : 69.99999999999999
+            Unit : kg/h
+        Élément 24 :
+            Name : Connexion - insoluble_solids
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 50.0
+            Expected : 50.0
+            Unit : kg/h
+        Élément 25 :
+            Name : Cristalliseur - Bilan global
+            Passed : True
+            Message : Residuel = 1.818989404e-12 kg/h
+            Value : 1.8189894035458565e-12
+            Expected : 0.0
+            Unit : kg/h
+        Élément 26 :
+            Name : Cristalliseur - Bilan water
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 0.0
+            Expected : 0.0
+            Unit : kg/h
+        Élément 27 :
+            Name : Cristalliseur - Bilan sucrose
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 0.0
+            Expected : 0.0
+            Unit : kg/h
+        Élément 28 :
+            Name : Cristalliseur - Bilan reducing_sugars
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 0.0
+            Expected : 0.0
+            Unit : kg/h
+        Élément 29 :
+            Name : Cristalliseur - Bilan soluble_non_sugars
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 0.0
+            Expected : 0.0
+            Unit : kg/h
+        Élément 30 :
+            Name : Cristalliseur - Bilan insoluble_solids
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 0.0
+            Expected : 0.0
+            Unit : kg/h
+        Élément 31 :
+            Name : Cristalliseur - Fermeture declaree
+            Passed : True
+            Message : mass_balance_closed = True
+            Value : None
+            Expected : None
+            Unit : 
+        Élément 32 :
+            Name : Cristalliseur - Croissance nette
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 287.8750000000018
+            Expected : 287.8750000000018
+            Unit : kg/h
+        Élément 33 :
+            Name : Cristalliseur - Recuperation nette
+            Passed : True
+            Message : Recuperation nette = 20.5625 %
+            Value : 0.20562500000000128
+            Expected : 1.0
+            Unit : fraction
+        Élément 34 :
+            Name : Procede - Bilan massique global
+            Passed : True
+            Message : Residuel = 0 kg/h
+            Value : 18082.35
+            Expected : 18082.35
+            Unit : kg/h
+        Élément 35 :
+            Name : Energie - Charge thermique non negative
+            Passed : True
+            Message : Charge thermique estimee = 3413.471270 kW
+            Value : 3413.4712700828222
+            Expected : 0.0
+            Unit : kW
+    Warnings :
+        Élément 1 :
+            La repartition de l'evaporation est imposee par des poids et non determinee par un solveur thermique.
+        Élément 2 :
+            La BPE est une donnee d'entree facultative. Elle n'est pas calculee a partir de la composition.
+        Élément 3 :
+            Les pertes thermiques et les pertes de produit ne sont pas modelisees.
+        Élément 4 :
+            La consommation reelle de vapeur ne peut pas etre deduite de la seule somme des charges thermiques.
+        Élément 5 :
+            La vapeur equivalente est une estimation a simple effet. Elle ne represente pas la consommation reelle d'une batterie multi-effets.
+        Élément 6 :
+            La fermeture du bilan energetique global n'est pas encore certifiee : le solveur thermique couple de la batterie reste a developper.
+    Timestamp : 2026-12-11T10:49:50
+
+----------------------------------------------------------------------------------------
+                                     FIN DU RAPPORT                                     
+========================================================================================

@@ -1,0 +1,469 @@
+{
+    "inputs": {
+        "feed_flow_kg_h": 10000.0,
+        "feed_temperature_C": 95.0,
+        "water_fraction": 0.84,
+        "sucrose_fraction": 0.14,
+        "reducing_sugars_fraction": 0.008,
+        "soluble_non_sugars_fraction": 0.006999999999999999,
+        "insoluble_solids_fraction": 0.005,
+        "number_of_effects": 3,
+        "target_soluble_solids_fraction": 0.8,
+        "steam_pressure_MPa_abs": 10.0,
+        "last_effect_pressure_MPa_abs": 5.0,
+        "crystallization_temperature_C": 60.0,
+        "crystallization_pressure_MPa_abs": 1.5,
+        "seed_crystals_kg_h": 8082.35,
+        "crystallizer_evaporated_water_kg_h": 0.0
+    },
+    "feed_stream": {
+        "water": 8400.0,
+        "sucrose": 1400.0000000000002,
+        "reducing_sugars": 80.0,
+        "soluble_non_sugars": 69.99999999999999,
+        "insoluble_solids": 50.0
+    },
+    "evaporator_result": {
+        "inlet": {
+            "water": 8400.0,
+            "sucrose": 1400.0000000000002,
+            "reducing_sugars": 80.0,
+            "soluble_non_sugars": 69.99999999999999,
+            "insoluble_solids": 50.0
+        },
+        "outlet": {
+            "water": 387.4999999999991,
+            "sucrose": 1400.0000000000002,
+            "reducing_sugars": 80.0,
+            "soluble_non_sugars": 69.99999999999999,
+            "insoluble_solids": 50.0
+        },
+        "effects": [
+            {
+                "effect_number": 1,
+                "pressure_MPa_abs": 8.333333333333334,
+                "saturation_temperature_C": 297.8730380456009,
+                "boiling_temperature_C": 297.8730380456009,
+                "bpe_C": 0.0,
+                "inlet": {
+                    "water": 8400.0,
+                    "sucrose": 1400.0000000000002,
+                    "reducing_sugars": 80.0,
+                    "soluble_non_sugars": 69.99999999999999,
+                    "insoluble_solids": 50.0
+                },
+                "outlet": {
+                    "water": 5729.166666666666,
+                    "sucrose": 1400.0000000000002,
+                    "reducing_sugars": 80.0,
+                    "soluble_non_sugars": 69.99999999999999,
+                    "insoluble_solids": 50.0
+                },
+                "evaporated_water": 2670.8333333333335,
+                "evaporation_fraction": 0.31795634920634924,
+                "latent_heat_kJ_kg": 1420.6536407892827,
+                "thermal_duty_kW": 1053.9803052614934,
+                "heat_transfer_area_m2": null,
+                "mass_balance_residual": 4.547473508864641e-13
+            },
+            {
+                "effect_number": 2,
+                "pressure_MPa_abs": 6.454972243679029,
+                "saturation_temperature_C": 280.39699206196815,
+                "boiling_temperature_C": 280.39699206196815,
+                "bpe_C": 0.0,
+                "inlet": {
+                    "water": 5729.166666666666,
+                    "sucrose": 1400.0000000000002,
+                    "reducing_sugars": 80.0,
+                    "soluble_non_sugars": 69.99999999999999,
+                    "insoluble_solids": 50.0
+                },
+                "outlet": {
+                    "water": 3058.3333333333326,
+                    "sucrose": 1400.0000000000002,
+                    "reducing_sugars": 80.0,
+                    "soluble_non_sugars": 69.99999999999999,
+                    "insoluble_solids": 50.0
+                },
+                "evaporated_water": 2670.8333333333335,
+                "evaporation_fraction": 0.46618181818181825,
+                "latent_heat_kJ_kg": 1540.618492054172,
+                "thermal_duty_kW": 1142.9820062577828,
+                "heat_transfer_area_m2": null,
+                "mass_balance_residual": -4.547473508864641e-13
+            },
+            {
+                "effect_number": 3,
+                "pressure_MPa_abs": 5.0,
+                "saturation_temperature_C": 263.9428711863302,
+                "boiling_temperature_C": 263.9428711863302,
+                "bpe_C": 0.0,
+                "inlet": {
+                    "water": 3058.3333333333326,
+                    "sucrose": 1400.0000000000002,
+                    "reducing_sugars": 80.0,
+                    "soluble_non_sugars": 69.99999999999999,
+                    "insoluble_solids": 50.0
+                },
+                "outlet": {
+                    "water": 387.4999999999991,
+                    "sucrose": 1400.0000000000002,
+                    "reducing_sugars": 80.0,
+                    "soluble_non_sugars": 69.99999999999999,
+                    "insoluble_solids": 50.0
+                },
+                "evaporated_water": 2670.8333333333335,
+                "evaporation_fraction": 0.8732970027247959,
+                "latent_heat_kJ_kg": 1639.7250237112378,
+                "thermal_duty_kW": 1216.5089585635458,
+                "heat_transfer_area_m2": null,
+                "mass_balance_residual": 4.547473508864641e-13
+            }
+        ],
+        "total_evaporated_water": 8012.5,
+        "total_thermal_duty_kW": 3413.4712700828222,
+        "equivalent_single_effect_steam_kg_h": 9326.388377369783,
+        "overall_mass_balance_residual": 9.094947017729282e-13,
+        "mass_balance_closed": true,
+        "target_concentration": 0.8,
+        "achieved_concentration": 0.8000000000000004,
+        "concentration_reached": true,
+        "warnings": [
+            "La repartition de l'evaporation est imposee par des poids et non determinee par un solveur thermique.",
+            "La BPE est une donnee d'entree facultative. Elle n'est pas calculee a partir de la composition.",
+            "Les pertes thermiques et les pertes de produit ne sont pas modelisees.",
+            "La consommation reelle de vapeur ne peut pas etre deduite de la seule somme des charges thermiques.",
+            "La vapeur equivalente est une estimation a simple effet. Elle ne represente pas la consommation reelle d'une batterie multi-effets."
+        ]
+    },
+    "crystallizer_result": {
+        "temperature_C": 60.0,
+        "pressure_MPa_abs": 1.5,
+        "evaporated_water": 0.0,
+        "feed_water": 387.4999999999991,
+        "feed_sucrose": 1400.0000000000002,
+        "feed_reducing_sugars": 80.0,
+        "feed_soluble_non_sugars": 69.99999999999999,
+        "feed_insoluble_solids": 50.0,
+        "seed_crystals": 8082.35,
+        "solubility_kg_per_kg_water": 2.87,
+        "saturation_capacity": 1112.1249999999975,
+        "sucrose_concentration_before_crystallization": 3.612903225806461,
+        "supersaturation_ratio_before_crystallization": 1.2588512981904045,
+        "mother_liquor_water": 387.4999999999991,
+        "mother_liquor_sucrose": 1112.1249999999975,
+        "mother_liquor_reducing_sugars": 80.0,
+        "mother_liquor_soluble_non_sugars": 69.99999999999999,
+        "mother_liquor_insoluble_solids": 50.0,
+        "crystal_mass_out": 8370.225000000002,
+        "net_crystal_growth": 287.8750000000018,
+        "vapor_mass": 0.0,
+        "mother_liquor_mass": 1699.6249999999966,
+        "total_output_mass": 10069.849999999999,
+        "sucrose_recovery": 0.20562500000000128,
+        "crystal_mass_fraction_in_mother_and_crystals": 0.8312164530752696,
+        "saturation_state": "crystallization",
+        "total_input_mass": 10069.85,
+        "overall_mass_residual": 1.8189894035458565e-12,
+        "water_balance_residual": 0.0,
+        "sucrose_balance_residual": 0.0,
+        "reducing_sugars_balance_residual": 0.0,
+        "soluble_non_sugars_balance_residual": 0.0,
+        "insoluble_solids_balance_residual": 0.0,
+        "mass_balance_closed": true
+    },
+    "validation_report": {
+        "checks": [
+            {
+                "name": "Alimentation generale - Debit total positif",
+                "passed": true,
+                "message": "Debit total = 10000.000000 kg/h",
+                "value": 10000.0,
+                "expected": 0.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Alimentation generale - Concentration physique",
+                "passed": true,
+                "message": "Fraction de solides solubles : 0.15577889",
+                "value": 0.15577889447236185,
+                "expected": 1.0,
+                "unit": "fraction"
+            },
+            {
+                "name": "Entree evaporateur - Debit total positif",
+                "passed": true,
+                "message": "Debit total = 10000.000000 kg/h",
+                "value": 10000.0,
+                "expected": 0.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Entree evaporateur - Concentration physique",
+                "passed": true,
+                "message": "Fraction de solides solubles : 0.15577889",
+                "value": 0.15577889447236185,
+                "expected": 1.0,
+                "unit": "fraction"
+            },
+            {
+                "name": "Sortie evaporateur - Debit total positif",
+                "passed": true,
+                "message": "Debit total = 1987.500000 kg/h",
+                "value": 1987.4999999999993,
+                "expected": 0.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Sortie evaporateur - Concentration physique",
+                "passed": true,
+                "message": "Fraction de solides solubles : 0.80000000",
+                "value": 0.8000000000000004,
+                "expected": 1.0,
+                "unit": "fraction"
+            },
+            {
+                "name": "Evaporateur - Bilan d'eau",
+                "passed": true,
+                "message": "Residuel = 9.094947018e-13 kg/h",
+                "value": 8012.500000000001,
+                "expected": 8012.5,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Evaporateur - Bilan massique global",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 10000.0,
+                "expected": 10000.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Evaporateur - Conservation sucrose",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 1400.0000000000002,
+                "expected": 1400.0000000000002,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Evaporateur - Conservation reducing_sugars",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 80.0,
+                "expected": 80.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Evaporateur - Conservation soluble_non_sugars",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 69.99999999999999,
+                "expected": 69.99999999999999,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Evaporateur - Conservation insoluble_solids",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 50.0,
+                "expected": 50.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Evaporateur - Nombre d'effets",
+                "passed": true,
+                "message": "Nombre d'effets calcules : 3",
+                "value": 3.0,
+                "expected": null,
+                "unit": "effets"
+            },
+            {
+                "name": "Effet 1 - Fermeture massique",
+                "passed": true,
+                "message": "Residuel = 4.547473509e-13 kg/h",
+                "value": 4.547473508864641e-13,
+                "expected": 0.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Effet 2 - Fermeture massique",
+                "passed": true,
+                "message": "Residuel = -4.547473509e-13 kg/h",
+                "value": -4.547473508864641e-13,
+                "expected": 0.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Effet 3 - Fermeture massique",
+                "passed": true,
+                "message": "Residuel = 4.547473509e-13 kg/h",
+                "value": 4.547473508864641e-13,
+                "expected": 0.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Evaporateur - Residuel global declare",
+                "passed": true,
+                "message": "Residuel = 9.094947018e-13 kg/h",
+                "value": 9.094947017729282e-13,
+                "expected": 0.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Evaporateur - Indicateur de fermeture",
+                "passed": true,
+                "message": "mass_balance_closed = True",
+                "value": null,
+                "expected": null,
+                "unit": ""
+            },
+            {
+                "name": "Evaporateur - Concentration cible",
+                "passed": true,
+                "message": "Concentration obtenue = 0.80000000 ; cible = 0.80000000",
+                "value": 0.8000000000000004,
+                "expected": 0.8,
+                "unit": "fraction"
+            },
+            {
+                "name": "Connexion - water",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 387.4999999999991,
+                "expected": 387.4999999999991,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Connexion - sucrose",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 1400.0000000000002,
+                "expected": 1400.0000000000002,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Connexion - reducing_sugars",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 80.0,
+                "expected": 80.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Connexion - soluble_non_sugars",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 69.99999999999999,
+                "expected": 69.99999999999999,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Connexion - insoluble_solids",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 50.0,
+                "expected": 50.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Cristalliseur - Bilan global",
+                "passed": true,
+                "message": "Residuel = 1.818989404e-12 kg/h",
+                "value": 1.8189894035458565e-12,
+                "expected": 0.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Cristalliseur - Bilan water",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 0.0,
+                "expected": 0.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Cristalliseur - Bilan sucrose",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 0.0,
+                "expected": 0.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Cristalliseur - Bilan reducing_sugars",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 0.0,
+                "expected": 0.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Cristalliseur - Bilan soluble_non_sugars",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 0.0,
+                "expected": 0.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Cristalliseur - Bilan insoluble_solids",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 0.0,
+                "expected": 0.0,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Cristalliseur - Fermeture declaree",
+                "passed": true,
+                "message": "mass_balance_closed = True",
+                "value": null,
+                "expected": null,
+                "unit": ""
+            },
+            {
+                "name": "Cristalliseur - Croissance nette",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 287.8750000000018,
+                "expected": 287.8750000000018,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Cristalliseur - Recuperation nette",
+                "passed": true,
+                "message": "Recuperation nette = 20.5625 %",
+                "value": 0.20562500000000128,
+                "expected": 1.0,
+                "unit": "fraction"
+            },
+            {
+                "name": "Procede - Bilan massique global",
+                "passed": true,
+                "message": "Residuel = 0 kg/h",
+                "value": 18082.35,
+                "expected": 18082.35,
+                "unit": "kg/h"
+            },
+            {
+                "name": "Energie - Charge thermique non negative",
+                "passed": true,
+                "message": "Charge thermique estimee = 3413.471270 kW",
+                "value": 3413.4712700828222,
+                "expected": 0.0,
+                "unit": "kW"
+            }
+        ],
+        "warnings": [
+            "La repartition de l'evaporation est imposee par des poids et non determinee par un solveur thermique.",
+            "La BPE est une donnee d'entree facultative. Elle n'est pas calculee a partir de la composition.",
+            "Les pertes thermiques et les pertes de produit ne sont pas modelisees.",
+            "La consommation reelle de vapeur ne peut pas etre deduite de la seule somme des charges thermiques.",
+            "La vapeur equivalente est une estimation a simple effet. Elle ne represente pas la consommation reelle d'une batterie multi-effets.",
+            "La fermeture du bilan energetique global n'est pas encore certifiee : le solveur thermique couple de la batterie reste a developper."
+        ],
+        "timestamp": "2026-12-11T10:49:50"
+    }
+}

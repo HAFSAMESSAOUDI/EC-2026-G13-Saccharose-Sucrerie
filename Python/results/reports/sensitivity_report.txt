@@ -1,0 +1,682 @@
+========================================================================================
+                                SUGAR PROCESS SIMULATOR                                 
+                           RAPPORT SCIENTIFIQUE DE SIMULATION                           
+========================================================================================
+
+Titre       : Analyse de sensibilité
+Version     : 1.3.0
+Date        : 08/12/2026 18:48:10 Maroc
+
+----------------------------------------------------------------------------------------
+
+Base inputs :
+    Feed flow kg h : 10000.0
+    Feed temperature c : 80.0
+    Water fraction : 0.3
+    Sucrose fraction : 0.6
+    Reducing sugars fraction : 0.02
+    Soluble non sugars fraction : 0.08
+    Insoluble solids fraction : 0.0
+    Number of effects : 4
+    Target soluble solids fraction : 0.8
+    Steam pressure mpa abs : 0.35
+    Last effect pressure mpa abs : 0.02
+    Crystallization temperature c : 60.0
+    Crystallization pressure mpa abs : 0.02
+    Seed crystals kg h : 50.0
+    Crystallizer evaporated water kg h : 0.0
+Configuration :
+    Number of effects values :
+        Élément 1 :
+            2
+        Élément 2 :
+            3
+        Élément 3 :
+            4
+        Élément 4 :
+            5
+        Élément 5 :
+            6
+        Élément 6 :
+            7
+        Élément 7 :
+            8
+    Target concentration values :
+        Élément 1 :
+            0.72
+        Élément 2 :
+            0.75
+        Élément 3 :
+            0.78
+        Élément 4 :
+            0.8
+        Élément 5 :
+            0.82
+        Élément 6 :
+            0.85
+    Crystallization temperature values c :
+        Élément 1 :
+            30.0
+        Élément 2 :
+            40.0
+        Élément 3 :
+            50.0
+        Élément 4 :
+            60.0
+        Élément 5 :
+            70.0
+        Élément 6 :
+            80.0
+    Crystallizer evaporation values kg h :
+        Élément 1 :
+            0.0
+        Élément 2 :
+            100.0
+        Élément 3 :
+            250.0
+        Élément 4 :
+            500.0
+    Seed crystals values kg h :
+        Élément 1 :
+            0.0
+        Élément 2 :
+            25.0
+        Élément 3 :
+            50.0
+        Élément 4 :
+            75.0
+        Élément 5 :
+            100.0
+Points :
+    Élément 1 :
+        Study name : number_of_effects
+        Parameter name : number_of_effects
+        Parameter value : 2.0
+        Number of effects : 2
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 792.6964698880913
+        Crystal mass kg h : 1027.500000000001
+        Net crystal growth kg h : 977.5000000000009
+        Mother liquor mass kg h : 7772.499999999999
+        Sucrose recovery : 0.16291666666666682
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 2 :
+        Study name : number_of_effects
+        Parameter name : number_of_effects
+        Parameter value : 3.0
+        Number of effects : 3
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 790.0425097218841
+        Crystal mass kg h : 1027.5000000000018
+        Net crystal growth kg h : 977.5000000000018
+        Mother liquor mass kg h : 7772.499999999997
+        Sucrose recovery : 0.16291666666666696
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 3 :
+        Study name : number_of_effects
+        Parameter name : number_of_effects
+        Parameter value : 4.0
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 1027.5
+        Net crystal growth kg h : 977.5
+        Mother liquor mass kg h : 7772.5
+        Sucrose recovery : 0.16291666666666665
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 4 :
+        Study name : number_of_effects
+        Parameter name : number_of_effects
+        Parameter value : 5.0
+        Number of effects : 5
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.3639725748491
+        Crystal mass kg h : 1027.5
+        Net crystal growth kg h : 977.5
+        Mother liquor mass kg h : 7772.5
+        Sucrose recovery : 0.16291666666666665
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 5 :
+        Study name : number_of_effects
+        Parameter name : number_of_effects
+        Parameter value : 6.0
+        Number of effects : 6
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 787.9882910961226
+        Crystal mass kg h : 1027.5000000000027
+        Net crystal growth kg h : 977.5000000000027
+        Mother liquor mass kg h : 7772.499999999996
+        Sucrose recovery : 0.16291666666666713
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 6 :
+        Study name : number_of_effects
+        Parameter name : number_of_effects
+        Parameter value : 7.0
+        Number of effects : 7
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 787.7290248818933
+        Crystal mass kg h : 1027.4999999999982
+        Net crystal growth kg h : 977.4999999999982
+        Mother liquor mass kg h : 7772.500000000002
+        Sucrose recovery : 0.16291666666666638
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 7 :
+        Study name : number_of_effects
+        Parameter name : number_of_effects
+        Parameter value : 8.0
+        Number of effects : 8
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 787.539243165663
+        Crystal mass kg h : 1027.5
+        Net crystal growth kg h : 977.5
+        Mother liquor mass kg h : 7772.5
+        Sucrose recovery : 0.16291666666666665
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 8 :
+        Study name : target_concentration
+        Parameter name : target_soluble_solids_fraction
+        Parameter value : 0.72
+        Number of effects : 4
+        Target concentration : 0.72
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 277.7777777777774
+        Syrup flow kg h : 9722.222222222223
+        Achieved concentration : 0.72
+        Thermal duty kw : 175.3239909510883
+        Crystal mass kg h : 0.0
+        Net crystal growth kg h : -50.0
+        Mother liquor mass kg h : 9772.222222222223
+        Sucrose recovery : 0.0
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 9 :
+        Study name : target_concentration
+        Parameter name : target_soluble_solids_fraction
+        Parameter value : 0.75
+        Number of effects : 4
+        Target concentration : 0.75
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 666.6666666666665
+        Syrup flow kg h : 9333.333333333334
+        Achieved concentration : 0.75
+        Thermal duty kw : 420.77757828261235
+        Crystal mass kg h : 0.0
+        Net crystal growth kg h : -50.0
+        Mother liquor mass kg h : 9383.333333333334
+        Sucrose recovery : 0.0
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 10 :
+        Study name : target_concentration
+        Parameter name : target_soluble_solids_fraction
+        Parameter value : 0.78
+        Number of effects : 4
+        Target concentration : 0.78
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1025.641025641026
+        Syrup flow kg h : 8974.358974358975
+        Achieved concentration : 0.78
+        Thermal duty kw : 647.3501204347888
+        Crystal mass kg h : 383.5897435897432
+        Net crystal growth kg h : 333.5897435897432
+        Mother liquor mass kg h : 8640.76923076923
+        Sucrose recovery : 0.05559829059829053
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 11 :
+        Study name : target_concentration
+        Parameter name : target_soluble_solids_fraction
+        Parameter value : 0.8
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 1027.5
+        Net crystal growth kg h : 977.5
+        Mother liquor mass kg h : 7772.5
+        Sucrose recovery : 0.16291666666666665
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 12 :
+        Study name : target_concentration
+        Parameter name : target_soluble_solids_fraction
+        Parameter value : 0.82
+        Number of effects : 4
+        Target concentration : 0.82
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1463.4146341463409
+        Syrup flow kg h : 8536.58536585366
+        Achieved concentration : 0.8199999999999998
+        Thermal duty kw : 923.658098669149
+        Crystal mass kg h : 1639.9999999999973
+        Net crystal growth kg h : 1589.9999999999973
+        Mother liquor mass kg h : 6946.585365853662
+        Sucrose recovery : 0.26499999999999957
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 13 :
+        Study name : target_concentration
+        Parameter name : target_soluble_solids_fraction
+        Parameter value : 0.85
+        Number of effects : 4
+        Target concentration : 0.85
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1764.705882352941
+        Syrup flow kg h : 8235.29411764706
+        Achieved concentration : 0.85
+        Thermal duty kw : 1113.823001336327
+        Crystal mass kg h : 2504.705882352939
+        Net crystal growth kg h : 2454.705882352939
+        Mother liquor mass kg h : 5780.588235294121
+        Sucrose recovery : 0.4091176470588232
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 14 :
+        Study name : crystallization_temperature
+        Parameter name : crystallization_temperature_C
+        Parameter value : 30.0
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 30.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 2252.5
+        Net crystal growth kg h : 2202.5
+        Mother liquor mass kg h : 6547.5
+        Sucrose recovery : 0.3670833333333333
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 15 :
+        Study name : crystallization_temperature
+        Parameter name : crystallization_temperature_C
+        Parameter value : 40.0
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 40.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 1885.0
+        Net crystal growth kg h : 1835.0
+        Mother liquor mass kg h : 6915.0
+        Sucrose recovery : 0.30583333333333335
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 16 :
+        Study name : crystallization_temperature
+        Parameter name : crystallization_temperature_C
+        Parameter value : 50.0
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 50.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 1500.0
+        Net crystal growth kg h : 1450.0
+        Mother liquor mass kg h : 7300.0
+        Sucrose recovery : 0.24166666666666667
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 17 :
+        Study name : crystallization_temperature
+        Parameter name : crystallization_temperature_C
+        Parameter value : 60.0
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 1027.5
+        Net crystal growth kg h : 977.5
+        Mother liquor mass kg h : 7772.5
+        Sucrose recovery : 0.16291666666666665
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 18 :
+        Study name : crystallization_temperature
+        Parameter name : crystallization_temperature_C
+        Parameter value : 70.0
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 70.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 450.0
+        Net crystal growth kg h : 400.0
+        Mother liquor mass kg h : 8350.0
+        Sucrose recovery : 0.06666666666666667
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 19 :
+        Study name : crystallization_temperature
+        Parameter name : crystallization_temperature_C
+        Parameter value : 80.0
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 80.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 0.0
+        Net crystal growth kg h : -50.0
+        Mother liquor mass kg h : 8800.0
+        Sucrose recovery : 0.0
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 20 :
+        Study name : crystallizer_evaporation
+        Parameter name : crystallizer_evaporated_water_kg_h
+        Parameter value : 0.0
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 1027.5
+        Net crystal growth kg h : 977.5
+        Mother liquor mass kg h : 7772.5
+        Sucrose recovery : 0.16291666666666665
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 21 :
+        Study name : crystallizer_evaporation
+        Parameter name : crystallizer_evaporated_water_kg_h
+        Parameter value : 100.0
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 100.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 1314.5
+        Net crystal growth kg h : 1264.5
+        Mother liquor mass kg h : 7385.5
+        Sucrose recovery : 0.21075
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 22 :
+        Study name : crystallizer_evaporation
+        Parameter name : crystallizer_evaporated_water_kg_h
+        Parameter value : 250.0
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 250.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 1745.0
+        Net crystal growth kg h : 1695.0
+        Mother liquor mass kg h : 6805.0
+        Sucrose recovery : 0.2825
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 23 :
+        Study name : crystallizer_evaporation
+        Parameter name : crystallizer_evaporated_water_kg_h
+        Parameter value : 500.0
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 500.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 2462.5
+        Net crystal growth kg h : 2412.5
+        Mother liquor mass kg h : 5837.5
+        Sucrose recovery : 0.40208333333333335
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 24 :
+        Study name : seed_crystals
+        Parameter name : seed_crystals_kg_h
+        Parameter value : 0.0
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 0.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 977.5
+        Net crystal growth kg h : 977.5
+        Mother liquor mass kg h : 7772.5
+        Sucrose recovery : 0.16291666666666665
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 25 :
+        Study name : seed_crystals
+        Parameter name : seed_crystals_kg_h
+        Parameter value : 25.0
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 25.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 1002.5
+        Net crystal growth kg h : 977.5
+        Mother liquor mass kg h : 7772.5
+        Sucrose recovery : 0.16291666666666665
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 26 :
+        Study name : seed_crystals
+        Parameter name : seed_crystals_kg_h
+        Parameter value : 50.0
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 50.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 1027.5
+        Net crystal growth kg h : 977.5
+        Mother liquor mass kg h : 7772.5
+        Sucrose recovery : 0.16291666666666665
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 27 :
+        Study name : seed_crystals
+        Parameter name : seed_crystals_kg_h
+        Parameter value : 75.0
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 75.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 1052.5
+        Net crystal growth kg h : 977.5
+        Mother liquor mass kg h : 7772.5
+        Sucrose recovery : 0.16291666666666665
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+    Élément 28 :
+        Study name : seed_crystals
+        Parameter name : seed_crystals_kg_h
+        Parameter value : 100.0
+        Number of effects : 4
+        Target concentration : 0.8
+        Crystallization temperature c : 60.0
+        Crystallizer evaporation kg h : 0.0
+        Seed crystals kg h : 100.0
+        Evaporated water kg h : 1250.0000000000005
+        Syrup flow kg h : 8750.0
+        Achieved concentration : 0.8
+        Thermal duty kw : 788.9579592798987
+        Crystal mass kg h : 1077.5
+        Net crystal growth kg h : 977.5
+        Mother liquor mass kg h : 7772.5
+        Sucrose recovery : 0.16291666666666665
+        Evaporator mass balance closed : True
+        Crystallizer mass balance closed : True
+        Status : SUCCESS
+        Error message : None
+
+----------------------------------------------------------------------------------------
+                                     FIN DU RAPPORT                                     
+========================================================================================

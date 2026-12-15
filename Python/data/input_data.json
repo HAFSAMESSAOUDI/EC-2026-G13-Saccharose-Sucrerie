@@ -1,0 +1,38 @@
+
+{
+  "project": {
+    "name": "SUGAR PROCESS SIMULATOR",
+    "version": "1.2.0",
+    "description": "Simulation énergétique d'une sucrerie avec évaporation à multiples effets et cristallisation sous vide",
+    "python_version": "3.15"
+  },
+  "feed": {
+    "flow_kg_h": 10000.0,
+    "temperature_C": 80.0,
+    "mass_fractions": {
+      "water": 0.30,
+      "sucrose": 0.60,
+      "reducing_sugars": 0.02,
+      "soluble_non_sugars": 0.08,
+      "insoluble_solids": 0.0
+    }
+  },
+  "evaporator": {
+    "number_of_effects": 4,
+    "feed_configuration": "forward_feed",
+    "target_soluble_solids_fraction": 0.80,
+    "steam_pressure_MPa_abs": 0.35,
+    "last_effect_pressure_MPa_abs": 0.020
+  },
+  "crystallizer": {
+    "temperature_C": 60.0,
+    "pressure_MPa_abs": 0.020,
+    "seed_crystals_kg_h": 50.0,
+    "evaporated_water_kg_h": 0.0
+  },
+  "simulation": {
+    "mass_balance_tolerance": 1e-6,
+    "energy_balance_tolerance": 1e-4,
+    "strict_validation": false
+  }
+}
