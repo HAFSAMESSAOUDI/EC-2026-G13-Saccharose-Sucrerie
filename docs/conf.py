@@ -1,12 +1,25 @@
-project = 'G13 — Performance énergétique d’une sucrerie : évaporation à multiples effets et cristallisation sous vide du saccharose.'
-author = 'TRAORÉ Bamoryba Habasse ; TANKOANO Y. Annick Axelle'
-copyright = '2026, ' + author
-language = 'fr'
-extensions = ['sphinx.ext.mathjax', 'sphinx.ext.githubpages']
-html_theme = 'alabaster'
-html_title = project
-html_static_path = ['_static']
-html_css_files = ['custom.css']
-html_theme_options = {'fixed_sidebar': True, 'page_width': '1160px', 'sidebar_width': '260px'}
-exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
-nitpicky = True
+project = "Performance énergétique d'une sucrerie"
+author = "Étudiant en génie des procédés et ingénierie chimique"
+copyright = "2026, Groupe 13"
+release = "1.0"
+
+extensions = [
+    "sphinx.ext.autodoc",
+    "sphinx.ext.mathjax",
+    "sphinx.ext.napoleon",
+    "sphinx.ext.viewcode",
+    "sphinx.ext.todo",
+]
+
+templates_path = ["_templates"]
+exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
+language = "fr"
+
+html_theme = "sphinx_rtd_theme"
+html_static_path = ["_static"]
+html_title = "Sucrerie — Évaporation et cristallisation"
+numfig = True
+todo_include_todos = True
+
+math_number_all = True
+math_eqref_format = "Éq. {number}"
